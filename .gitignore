@@ -2,3 +2,5 @@
 /dist/
 /nbproject/private/
 *.class
+# Ignore bundled Java Runtime
+/distribution/Linux/SnakeGame/lib/runtime/
